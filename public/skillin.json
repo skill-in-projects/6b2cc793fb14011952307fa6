@@ -1,0 +1,11 @@
+{
+  "name": "Manuscript Deal Board",
+  "brief": "A tool for a literary agent who sends manuscripts to publishers. It tracks each manuscript from submission through reading, offer and contract negotiation to a signed contract. The main screens are the stage board, a forecast of advances likely to close, a Stalled list for editors who have gone quiet, and a rules screen.",
+  "pages": [
+    {"name": "Home", "path": "/"},
+    {"name": "Stage board", "path": "/#/board"},
+    {"name": "Forecast", "path": "/#/forecast"},
+    {"name": "Stalled", "path": "/#/stalled"},
+    {"name": "Rules", "path": "/#/rules"}
+  ]
+}
